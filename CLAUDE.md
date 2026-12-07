@@ -110,7 +110,7 @@ Supplied directly by the client on 2026-08-10. **This is current and correct:**
 
 - WhatsApp `5534999680441` — (34) 99968-0441
 - `kimassavarejo@gmail.com`
-- Rua Pio XXI, **152** — Lagoinha, Uberlândia — MG
+- Rua Pio XII, **152** — Lagoinha, Uberlândia — MG
 - Seg–Sex 8h30–12h and 13h30–17h30 · Sáb 8h–12h
 
 Superseded and **removed** from the site: the old (34) 99149-8777 WhatsApp, the

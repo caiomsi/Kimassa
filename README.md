@@ -70,7 +70,7 @@ O GitHub Pages publica sozinho depois do push.
 - [ ] **Coordenadas exatas** e **CEP** no JSON-LD (hoje é o centro de Uberlândia)
 
 Já está correto e no ar: WhatsApp (34) 99968-0441, e-mail kimassavarejo@gmail.com,
-endereço na Rua Pio XXI, 152 — Lagoinha, e o horário seg–sex 8h30–12h / 13h30–17h30
+endereço na Rua Pio XII, 152 — Lagoinha, e o horário seg–sex 8h30–12h / 13h30–17h30
 e sáb 8h–12h.
 
 ---
